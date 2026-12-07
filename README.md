@@ -23,6 +23,6 @@ My role is directing the work, establishing priorities and constraints, reviewin
 
 ## Read the paper
 
-[Dynamic Rules for Long-Horizon Work on Static AI (PDF)](./Dynamic%20Rules%20for%20Long-Horizon%20Work%20on%20Static%20AI.pdf)
+[Keeping AI agents on track through a long project (PDF)](./Keeping-AI-Agents-on-Track.pdf)
 
 The paper describes the approach as a practitioner case study. It is not a controlled benchmark or a claim that the workflow eliminates AI errors.
